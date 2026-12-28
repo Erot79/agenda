@@ -1,1 +1,123 @@
-# agenda
+# Agenda
+
+An agenda for your Android phone: appointments, to-dos, alarms and notes. You can type, dictate, or send things from your Windows PC. Your data stays on your phone and your PC: nothing goes to the cloud.
+
+| Download | For |
+|---|---|
+| [**Agenda.apk**](https://github.com/Erot79/agenda/releases/latest/download/Agenda.apk) | Android phone, version 14 or later |
+| [**Agenda-PC-Setup.exe**](https://github.com/Erot79/agenda/releases/latest/download/Agenda-PC-Setup.exe) | Windows PC, optional; includes the Gmail extension for Chrome |
+
+[English](#english) · [Italiano](#italiano)
+
+## English
+
+### 1. Phone
+
+1. On the phone, open the **Agenda.apk** link above and download it. The browser may warn that this kind of file can be harmful: that's the standard message for apps from outside the Play Store.
+2. Open the downloaded file. If asked, allow the browser to install apps, then go back. Tap **Install**, then **Open**. If Play Protect offers to scan the app, you can accept.
+3. Agenda shows **Set up your phone**. Go through the steps one by one:
+   - **Notifications**: Allow.
+   - **Battery**: press **Remove limits** and choose **Allow**. Agenda's battery use **must not be managed automatically**, otherwise reminders can arrive late or not at all.
+   - **Xiaomi settings**: see below.
+   - **Full screen**: Allow, so the alarm shows over the lock screen.
+   - **Test**: press **Test in 1 minute**, lock the phone and wait. It must ring.
+
+Agenda starts in English. To change it: **Settings**, under **Lingua · Language**.
+
+### 2. Xiaomi phones
+
+> Not tested yet on a Xiaomi 17T Pro. These steps come from guides for HyperOS 3, and names or positions may differ a little. The one-minute test tells you if everything is right.
+
+In the phone's **Settings > Apps > Manage apps > Agenda**:
+
+- turn off **Pause app activity if unused**
+- **Battery** (or **Power**): choose **No restrictions**
+- turn on **Background autostart**. If it isn't there, look in **Settings > Apps > Permissions > Background autostart**; some phones don't have it
+- **Other permissions**: allow **Show on Lock screen** and **Open new windows while running in the background**
+
+If the test rings late or not at all, check these again first.
+
+### 3. Windows PC (optional)
+
+1. Download and open **Agenda-PC-Setup.exe**. The program isn't signed, so the browser may ask whether to keep it and Windows may show “Windows protected your PC”: press **More info**, then **Run anyway**.
+2. Press **Install** and confirm the Windows request. Then press **Open Agenda** and **Link a phone**: a code appears.
+3. On the phone, in Agenda: **Settings > Link to a PC**, and type the code. Phone and PC must be on the same Wi-Fi, set in Windows as a **private network**.
+
+### 4. Gmail in Chrome (optional)
+
+1. In Chrome on the PC, type `chrome://extensions` in the address bar.
+2. Turn on **Developer mode**, at the top right.
+3. Press **Load unpacked** and choose `C:\Program Files\Agenda PC\estensione-gmail`.
+
+When you open an email in Gmail you'll see the **Agenda** button. The whole email, with links and images, goes into the appointment, to-do or note. If you select a part first, only the subject and that part are sent. The attachments are sent too, unless you turn off **Attachments** next to **Send**; files stored on Google Drive are not. It works with Gmail only.
+
+**What it can access:** the open Gmail page, the images and attachments of the emails you send, and the Agenda program on the same PC. In Chrome's details it appears as access to `mail.google.com`, `googleusercontent.com` and `localhost`. There's no Google sign-in and no password to enter: it uses the Gmail page you already have open. Each Windows user who wants it repeats these steps in their own Chrome.
+
+### 5. Everyday use
+
+- **From Gmail on the phone:** select the text, then **Share > Save to Agenda**. It is saved only when you press **Save**.
+- **From the PC:** select something, then **Ctrl + right-click**. For files: right-click and **Send to notes** (on Windows 11 it's under **Show more options**).
+- **Backup:** **Settings > Backup on the PC**. It's encrypted with a password you choose: without that password it can't be opened.
+
+### 6. Updates
+
+- **Phone:** open the same link, download and install over the app. **Don't uninstall it first**: that would delete your data.
+- **PC:** run the new **Agenda-PC-Setup.exe** over the old one, then in `chrome://extensions` press the reload arrow on Agenda.
+
+## Italiano
+
+### 1. Telefono
+
+1. Dal telefono apri il link **Agenda.apk** qui sopra e scaricalo. Il browser può avvisare che questo tipo di file può essere dannoso: è il messaggio normale per le app fuori dal Play Store.
+2. Apri il file scaricato. Se lo chiede, consenti al browser di installare app e torna indietro. Tocca **Installa**, poi **Apri**. Se Play Protect propone di analizzare l'app, puoi accettare.
+3. Agenda parte in inglese. Per averla in italiano: **Settings**, alla voce **Lingua · Language**.
+4. Nella schermata **Prepara il telefono** (**Set up your phone**) segui i passi uno per uno:
+   - **Notifiche**: Consenti.
+   - **Batteria**: premi **Togli i limiti** e scegli **Consenti**. La batteria di Agenda **non deve essere in gestione automatica**, altrimenti gli avvisi possono arrivare in ritardo o non arrivare.
+   - **Impostazioni Xiaomi**: vedi sotto.
+   - **Schermo intero**: Consenti, così la sveglia compare sopra il blocco.
+   - **Prova**: premi **Prova tra 1 minuto**, blocca il telefono e aspetta. Deve suonare.
+
+### 2. Telefoni Xiaomi
+
+> Non ancora provato su uno Xiaomi 17T Pro. I passaggi vengono da guide per HyperOS 3: nomi e posizioni possono cambiare un po'. La prova di un minuto dice se è tutto a posto.
+
+Nelle **Impostazioni** del telefono, **App > Gestisci app > Agenda**:
+
+- spegni **Pause app activity if unused** (la sospensione dell'app se non la usi)
+- **Batteria**: scegli **Nessuna restrizione**
+- accendi **Background autostart** (l'avvio automatico in background). Se non c'è, cercalo in **Impostazioni > App > Autorizzazioni**; alcuni telefoni non ce l'hanno
+- **Altre autorizzazioni**: consenti di mostrarsi sulla schermata di blocco e di aprire finestre in background
+
+Se la prova suona in ritardo o non suona, ricontrolla prima queste voci.
+
+### 3. PC Windows (facoltativo)
+
+1. Scarica e apri **Agenda-PC-Setup.exe**. Il programma non è firmato, quindi il browser può chiedere se tenerlo e Windows può mostrare «PC protetto da Windows»: premi **Ulteriori informazioni**, poi **Esegui comunque**.
+2. Scegli **Italiano**, premi **Installa** e conferma la richiesta di Windows. Poi premi **Apri Agenda** e **Collega un telefono**: compare un codice.
+3. Sul telefono, in Agenda: **Impostazioni > Collega a un PC**, e scrivi il codice. Telefono e PC devono essere sulla stessa rete Wi-Fi, impostata in Windows come **rete privata**.
+
+### 4. Gmail in Chrome (facoltativo)
+
+1. In Chrome, sul PC, scrivi `chrome://extensions` nella barra degli indirizzi.
+2. Accendi **Modalità sviluppatore**, in alto a destra.
+3. Premi **Carica estensione non pacchettizzata** e scegli `C:\Program Files\Agenda PC\estensione-gmail`.
+
+Quando apri una mail in Gmail compare il pulsante **Agenda**. La mail intera, con link e immagini, va nell'appuntamento, nel ToDo o nella nota. Se prima ne selezioni una parte, arrivano solo l'oggetto e quella parte. Arrivano anche gli allegati, a meno di spegnere **Allegati** accanto a **Invia**; i file che stanno su Google Drive no. Funziona solo con Gmail.
+
+**A che cosa accede:** alla pagina di Gmail aperta, alle immagini e agli allegati delle mail che invii e al programma Agenda sullo stesso PC. Nei dettagli di Chrome si legge come accesso a `mail.google.com`, `googleusercontent.com` e `localhost`. Non c'è nessun accesso a Google da fare e nessuna password da inserire: usa la pagina di Gmail che hai già aperta. Ogni utente Windows che la vuole ripete questi passi nel suo Chrome.
+
+### 5. Uso di tutti i giorni
+
+- **Da Gmail sul telefono:** seleziona il testo, poi **Condividi > Salva in agenda**. Si salva solo premendo **Salva**.
+- **Dal PC:** seleziona qualcosa, poi **Ctrl + tasto destro**. Per i file: tasto destro e **Invia alle note** (in Windows 11 sta in **Mostra altre opzioni**).
+- **Copia di sicurezza:** **Impostazioni > Copia di sicurezza sul PC**. È cifrata con una password scelta da te: senza quella password non si apre.
+
+### 6. Aggiornamenti
+
+- **Telefono:** apri lo stesso link, scarica e installa sopra l'app. **Non disinstallarla prima**: si perderebbero i dati.
+- **PC:** apri il nuovo **Agenda-PC-Setup.exe** sopra il vecchio, poi in `chrome://extensions` premi la freccia di ricarica su Agenda.
+
+---
+
+[Third-party licences](licenses/README.md)
