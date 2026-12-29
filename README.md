@@ -1,6 +1,6 @@
 # Agenda
 
-An agenda for your Android phone: appointments, to-dos, alarms and notes. You can type, dictate, or send things from your Windows PC. Your data stays on your phone and your PC: nothing goes to the cloud.
+An agenda for your Android phone: appointments, ToDo, alarms and notes. You can type, dictate, or send things from your Windows PC. Your data stays on your phone and your PC: nothing goes to the cloud.
 
 | Download | For |
 |---|---|
@@ -49,7 +49,7 @@ If the test rings late or not at all, check these again first.
 2. Turn on **Developer mode**, at the top right.
 3. Press **Load unpacked** and choose `C:\Program Files\Agenda PC\estensione-gmail`.
 
-When you open an email in Gmail you'll see the **Agenda** button. The whole email, with links and images, goes into the appointment, to-do or note. If you select a part first, only the subject and that part are sent. The attachments are sent too, unless you turn off **Attachments** next to **Send**; files stored on Google Drive are not. It works with Gmail only.
+When you open an email in Gmail you'll see the **Agenda** button. The whole email, with links and images, goes into the appointment, ToDo or note. If you select a part first, only the subject and that part are sent. The attachments are sent too, unless you turn off **Attachments** next to **Send**; files stored on Google Drive are not. It works with Gmail only.
 
 **What it can access:** the open Gmail page, the images and attachments of the emails you send, and the Agenda program on the same PC. In Chrome's details it appears as access to `mail.google.com`, `googleusercontent.com` and `localhost`. There's no Google sign-in and no password to enter: it uses the Gmail page you already have open. Each Windows user who wants it repeats these steps in their own Chrome.
 
@@ -57,9 +57,26 @@ When you open an email in Gmail you'll see the **Agenda** button. The whole emai
 
 - **From Gmail on the phone:** select the text, then **Share > Save to Agenda**. It is saved only when you press **Save**.
 - **From the PC:** select something, then **Ctrl + right-click**. For files: right-click and **Send to notes** (on Windows 11 it's under **Show more options**).
+- **What a symbol does:** touch and hold it, on any screen, to read the explanation. In notes it appears by itself the first time: press **Continue** to go on. To see the explanations again: **Settings > Show them again**.
 - **Backup:** **Settings > Backup on the PC**. It's encrypted with a password you choose: without that password it can't be opened.
 
-### 6. Updates
+### 6. Before an important alarm
+
+The evening before, check that:
+
+- the phone is on and charging
+- in Agenda it is an **Alarm**, switched on, with the right day and time
+- the phone's **alarm volume** is at least halfway up
+- total silence and ultra battery saving are off
+- in **Settings**, **Check and repair** finds nothing missing. Then press **Run the real test**, turn the screen off and wait: it must ring after one minute.
+
+**What Agenda checks by itself:** every evening, no later than 22:00, and every time the phone starts, it checks notifications, exact times, full screen, volume, battery limits and automatic start. If something could stop an alarm, a notification tells you what, and **Open the setting** takes you there. If the app stops checking in for more than 12 hours while the phone is on the Wi-Fi, the program on the PC warns you.
+
+**After a restart:** alarms ring even before you enter the SIM and phone PINs. You can snooze them or mark them as completed without unlocking. Until you unlock, only the names of alarms are shown: the text of appointments and ToDos stays hidden.
+
+**Limits:** Agenda can't ring if the phone is turned off. If the app is force-stopped from the phone's settings, it doesn't ring until you open it again.
+
+### 7. Updates
 
 - **Phone:** open the same link, download and install over the app. **Don't uninstall it first**: that would delete your data.
 - **PC:** run the new **Agenda-PC-Setup.exe** over the old one, then in `chrome://extensions` press the reload arrow on Agenda.
@@ -111,9 +128,26 @@ Quando apri una mail in Gmail compare il pulsante **Agenda**. La mail intera, co
 
 - **Da Gmail sul telefono:** seleziona il testo, poi **Condividi > Salva in agenda**. Si salva solo premendo **Salva**.
 - **Dal PC:** seleziona qualcosa, poi **Ctrl + tasto destro**. Per i file: tasto destro e **Invia alle note** (in Windows 11 sta in **Mostra altre opzioni**).
+- **Che cosa fa un simbolo:** tienilo premuto, in qualunque schermata, per leggere la spiegazione. Nelle note compare da sola la prima volta: premi **Prosegui** per andare avanti. Per rivedere le spiegazioni: **Impostazioni > Mostrale di nuovo**.
 - **Copia di sicurezza:** **Impostazioni > Copia di sicurezza sul PC**. È cifrata con una password scelta da te: senza quella password non si apre.
 
-### 6. Aggiornamenti
+### 6. Prima di una sveglia importante
+
+La sera prima controlla che:
+
+- il telefono sia acceso e in carica
+- in Agenda sia una **Sveglia**, accesa, con il giorno e l'ora giusti
+- il **volume della sveglia** del telefono sia almeno a metà
+- il silenzio totale e l'ultra risparmio energetico siano spenti
+- in **Impostazioni**, **Controlla e ripara** non trovi niente che manca. Poi premi **Fai la prova reale**, spegni lo schermo e aspetta: deve suonare dopo un minuto.
+
+**Che cosa controlla da sola:** ogni sera, al più tardi alle 22, e a ogni accensione del telefono, Agenda controlla notifiche, orari esatti, schermo intero, volume, limiti della batteria e avvio automatico. Se qualcosa può impedire a una sveglia di suonare, una notifica dice che cosa, e **Apri l'impostazione** ti ci porta. Se l'app non si fa viva per più di 12 ore mentre il telefono è sul Wi-Fi, ti avvisa il programma sul PC.
+
+**Dopo un riavvio:** le sveglie suonano anche prima di inserire i PIN della SIM e del telefono. Puoi rimandarle o segnarle come completate senza sbloccare. Finché non sblocchi si vedono solo i nomi delle sveglie: il testo di appuntamenti e ToDo resta nascosto.
+
+**Limiti:** a telefono spento Agenda non può suonare. Dopo un arresto forzato dell'app dalle impostazioni del telefono non suona finché non la riapri.
+
+### 7. Aggiornamenti
 
 - **Telefono:** apri lo stesso link, scarica e installa sopra l'app. **Non disinstallarla prima**: si perderebbero i dati.
 - **PC:** apri il nuovo **Agenda-PC-Setup.exe** sopra il vecchio, poi in `chrome://extensions` premi la freccia di ricarica su Agenda.
