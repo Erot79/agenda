@@ -57,6 +57,8 @@ When you open an email in Gmail you'll see the **Agenda** button. The whole emai
 
 - **From Gmail on the phone:** select the text, then **Share > Save to Agenda**. It is saved only when you press **Save**.
 - **From the PC:** select something, then **Ctrl + right-click**. For files: right-click and **Send to notes** (on Windows 11 it's under **Show more options**).
+- **Send an appointment or a ToDo to someone:** open it, tap the share symbol, then **Send to…** and choose WhatsApp or another app. The other person taps the file in the chat and presses **Save**. The first time, Android asks which app to use: choose **Agenda**, then **Always**. From then on, calendar files open in Agenda. The two copies are separate: a later change on one phone doesn't reach the other. Agenda also opens invitations from other calendars, one event at a time.
+- **This morning, tonight, tomorrow:** if you say one of these without a time, Agenda uses the time you choose in **Settings**. If that time has already passed today, it asks you for one.
 - **What a symbol does:** touch and hold it, on any screen, to read the explanation. In notes it appears by itself the first time: press **Continue** to go on. To see the explanations again: **Settings > Show them again**.
 - **Backup:** **Settings > Backup on the PC**. It's encrypted with a password you choose: without that password it can't be opened.
 
@@ -66,7 +68,7 @@ The evening before, check that:
 
 - the phone is on and charging
 - in Agenda it is an **Alarm**, switched on, with the right day and time
-- the phone's **alarm volume** is at least halfway up
+- the phone's **alarm volume** is at least halfway up (if it is low, Agenda raises it while it rings, unless you turned this off)
 - total silence and ultra battery saving are off
 - in **Settings**, **Check and repair** finds nothing missing. Then press **Run the real test**, turn the screen off and wait: it must ring after one minute.
 
@@ -128,6 +130,8 @@ Quando apri una mail in Gmail compare il pulsante **Agenda**. La mail intera, co
 
 - **Da Gmail sul telefono:** seleziona il testo, poi **Condividi > Salva in agenda**. Si salva solo premendo **Salva**.
 - **Dal PC:** seleziona qualcosa, poi **Ctrl + tasto destro**. Per i file: tasto destro e **Invia alle note** (in Windows 11 sta in **Mostra altre opzioni**).
+- **Mandare un appuntamento o un ToDo a un'altra persona:** aprilo, tocca il simbolo di condivisione, poi **Invia a…** e scegli WhatsApp o un'altra app. Chi lo riceve tocca il file nella chat e preme **Salva**. La prima volta Android chiede con quale app aprirlo: si sceglie **Agenda**, poi **Sempre**. Da lì in poi i file di calendario si aprono con Agenda. Le due copie sono separate: una modifica fatta dopo su un telefono non arriva all'altro. Agenda apre anche gli inviti di altri calendari, un evento alla volta.
+- **Stamattina, stasera, domani:** se li dici senza un'ora, Agenda usa quella che scegli in **Impostazioni**. Se per oggi quell'ora è già passata, te ne chiede una.
 - **Che cosa fa un simbolo:** tienilo premuto, in qualunque schermata, per leggere la spiegazione. Nelle note compare da sola la prima volta: premi **Prosegui** per andare avanti. Per rivedere le spiegazioni: **Impostazioni > Mostrale di nuovo**.
 - **Copia di sicurezza:** **Impostazioni > Copia di sicurezza sul PC**. È cifrata con una password scelta da te: senza quella password non si apre.
 
@@ -137,7 +141,7 @@ La sera prima controlla che:
 
 - il telefono sia acceso e in carica
 - in Agenda sia una **Sveglia**, accesa, con il giorno e l'ora giusti
-- il **volume della sveglia** del telefono sia almeno a metà
+- il **volume della sveglia** del telefono sia almeno a metà (se è basso, Agenda lo alza finché suona, a meno che tu non l'abbia spento)
 - il silenzio totale e l'ultra risparmio energetico siano spenti
 - in **Impostazioni**, **Controlla e ripara** non trovi niente che manca. Poi premi **Fai la prova reale**, spegni lo schermo e aspetta: deve suonare dopo un minuto.
 
